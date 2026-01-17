@@ -75,7 +75,7 @@ apps = gr.Interface(
         gr.Radio([0, 1], label="WiFi"),
     ],
     outputs=gr.Label(label="Predicted Price Range"),
-    title="Mobile Price Range Predictor"
+    title="Mobile Price Predictor"
 )
 
 
